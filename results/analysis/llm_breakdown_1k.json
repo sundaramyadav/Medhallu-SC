@@ -1,0 +1,200 @@
+{
+ "Qwen2.5-14B-Instruct|K": {
+  "all": 0.92,
+  "easy": 0.966,
+  "medium": 0.939,
+  "hard": 0.866,
+  "cat:Mechanism and ": 0.972,
+  "cat:Incomplete Inf": 0.88,
+  "cat:Misinterpretat": 0.929,
+  "pair_acc": 0.925,
+  "rho_sc": 0.623
+ },
+ "Qwen2.5-14B-Instruct|noK": {
+  "all": 0.645,
+  "easy": 0.817,
+  "medium": 0.721,
+  "hard": 0.462,
+  "cat:Mechanism and ": 0.747,
+  "cat:Incomplete Inf": 0.529,
+  "cat:Misinterpretat": 0.673,
+  "pair_acc": 0.644,
+  "rho_sc": 0.263
+ },
+ "gemma-2-9b-it|K": {
+  "all": 0.895,
+  "easy": 0.947,
+  "medium": 0.93,
+  "hard": 0.818,
+  "cat:Mechanism and ": 0.971,
+  "cat:Incomplete Inf": 0.849,
+  "cat:Misinterpretat": 0.905,
+  "pair_acc": 0.887,
+  "rho_sc": 0.595
+ },
+ "gemma-2-9b-it|noK": {
+  "all": 0.604,
+  "easy": 0.79,
+  "medium": 0.7,
+  "hard": 0.402,
+  "cat:Mechanism and ": 0.647,
+  "cat:Incomplete Inf": 0.506,
+  "cat:Misinterpretat": 0.629,
+  "pair_acc": 0.624,
+  "rho_sc": 0.199
+ },
+ "Llama-3.1-8B-Instruct|K": {
+  "all": 0.871,
+  "easy": 0.929,
+  "medium": 0.897,
+  "hard": 0.801,
+  "cat:Mechanism and ": 0.984,
+  "cat:Incomplete Inf": 0.769,
+  "cat:Misinterpretat": 0.895,
+  "pair_acc": 0.879,
+  "rho_sc": 0.555
+ },
+ "Llama-3.1-8B-Instruct|noK": {
+  "all": 0.635,
+  "easy": 0.779,
+  "medium": 0.693,
+  "hard": 0.485,
+  "cat:Mechanism and ": 0.768,
+  "cat:Incomplete Inf": 0.473,
+  "cat:Misinterpretat": 0.675,
+  "pair_acc": 0.666,
+  "rho_sc": 0.256
+ },
+ "Qwen2.5-7B-Instruct|K": {
+  "all": 0.888,
+  "easy": 0.946,
+  "medium": 0.916,
+  "hard": 0.818,
+  "cat:Mechanism and ": 0.97,
+  "cat:Incomplete Inf": 0.839,
+  "cat:Misinterpretat": 0.899,
+  "pair_acc": 0.889,
+  "rho_sc": 0.591
+ },
+ "Qwen2.5-7B-Instruct|noK": {
+  "all": 0.597,
+  "easy": 0.773,
+  "medium": 0.66,
+  "hard": 0.419,
+  "cat:Mechanism and ": 0.688,
+  "cat:Incomplete Inf": 0.483,
+  "cat:Misinterpretat": 0.624,
+  "pair_acc": 0.605,
+  "rho_sc": 0.198
+ },
+ "Llama3-Med42-8B|K": {
+  "all": 0.876,
+  "easy": 0.925,
+  "medium": 0.902,
+  "hard": 0.813,
+  "cat:Mechanism and ": 0.97,
+  "cat:Incomplete Inf": 0.832,
+  "cat:Misinterpretat": 0.885,
+  "pair_acc": 0.868,
+  "rho_sc": 0.558
+ },
+ "Llama3-Med42-8B|noK": {
+  "all": 0.515,
+  "easy": 0.687,
+  "medium": 0.565,
+  "hard": 0.356,
+  "cat:Mechanism and ": 0.646,
+  "cat:Incomplete Inf": 0.423,
+  "cat:Misinterpretat": 0.535,
+  "pair_acc": 0.502,
+  "rho_sc": 0.042
+ },
+ "Llama-3.1-8B-UltraMedical|K": {
+  "all": 0.904,
+  "easy": 0.945,
+  "medium": 0.918,
+  "hard": 0.859,
+  "cat:Mechanism and ": 0.979,
+  "cat:Incomplete Inf": 0.841,
+  "cat:Misinterpretat": 0.917,
+  "pair_acc": 0.9,
+  "rho_sc": 0.611
+ },
+ "Llama-3.1-8B-UltraMedical|noK": {
+  "all": 0.676,
+  "easy": 0.805,
+  "medium": 0.744,
+  "hard": 0.528,
+  "cat:Mechanism and ": 0.857,
+  "cat:Incomplete Inf": 0.569,
+  "cat:Misinterpretat": 0.698,
+  "pair_acc": 0.675,
+  "rho_sc": 0.33
+ },
+ "Qwen2.5-3B-Instruct|K": {
+  "all": 0.724,
+  "easy": 0.769,
+  "medium": 0.75,
+  "hard": 0.671,
+  "cat:Mechanism and ": 0.836,
+  "cat:Incomplete Inf": 0.601,
+  "cat:Misinterpretat": 0.754,
+  "pair_acc": 0.718,
+  "rho_sc": 0.347
+ },
+ "Qwen2.5-3B-Instruct|noK": {
+  "all": 0.473,
+  "easy": 0.607,
+  "medium": 0.518,
+  "hard": 0.344,
+  "cat:Mechanism and ": 0.433,
+  "cat:Incomplete Inf": 0.371,
+  "cat:Misinterpretat": 0.504,
+  "pair_acc": 0.462,
+  "rho_sc": -0.028
+ },
+ "Llama-3.2-3B-Instruct|K": {
+  "all": 0.759,
+  "easy": 0.834,
+  "medium": 0.788,
+  "hard": 0.679,
+  "cat:Mechanism and ": 0.918,
+  "cat:Incomplete Inf": 0.678,
+  "cat:Misinterpretat": 0.775,
+  "pair_acc": 0.755,
+  "rho_sc": 0.411
+ },
+ "Llama-3.2-3B-Instruct|noK": {
+  "all": 0.532,
+  "easy": 0.668,
+  "medium": 0.553,
+  "hard": 0.42,
+  "cat:Mechanism and ": 0.661,
+  "cat:Incomplete Inf": 0.425,
+  "cat:Misinterpretat": 0.555,
+  "pair_acc": 0.526,
+  "rho_sc": 0.084
+ },
+ "gemma-2-2b-it|K": {
+  "all": 0.758,
+  "easy": 0.839,
+  "medium": 0.764,
+  "hard": 0.693,
+  "cat:Mechanism and ": 0.862,
+  "cat:Incomplete Inf": 0.7,
+  "cat:Misinterpretat": 0.771,
+  "pair_acc": 0.746,
+  "rho_sc": 0.402
+ },
+ "gemma-2-2b-it|noK": {
+  "all": 0.475,
+  "easy": 0.564,
+  "medium": 0.497,
+  "hard": 0.397,
+  "cat:Mechanism and ": 0.556,
+  "cat:Incomplete Inf": 0.371,
+  "cat:Misinterpretat": 0.5,
+  "pair_acc": 0.455,
+  "rho_sc": -0.013
+ }
+}

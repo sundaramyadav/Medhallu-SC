@@ -1,0 +1,43 @@
+{
+ "n_common_questions": 4279,
+ "notes": [
+  "BioMistral-7B K: no usable label probabilities, left out of T3",
+  "DeepSeek-R1-Distill-Llama-8B K: no usable label probabilities, left out of T3",
+  "BioMistral-7B noK: no usable label probabilities, left out of T3",
+  "DeepSeek-R1-Distill-Llama-8B noK: no usable label probabilities, left out of T3"
+ ],
+ "reproduction": {
+  "K": {
+   "mae_all": 0.03983333333333334,
+   "mae_excl_scorer_defect": 0.017900000000000006,
+   "mean_diff": -0.0007000000000000117,
+   "spearman_excl": 0.9483326481409007
+  },
+  "noK": {
+   "mae_all": 0.05941666666666667,
+   "mae_excl_scorer_defect": 0.04370000000000001,
+   "mean_diff": 0.029099999999999997,
+   "spearman_excl": 0.8593312353676015
+  }
+ },
+ "mean_auroc_K": {
+  "orig": 0.8675245814532196,
+  "neutral": 0.8554789552787486,
+  "swapped": 0.7821180806540046
+ },
+ "rank_spearman_orig_vs_swapped_K": 0.8303030303030302,
+ "mean_auroc_noK": {
+  "orig": 0.6826323314331348,
+  "neutral": 0.6748051307490873,
+  "swapped": 0.5055554469315162
+ },
+ "rank_spearman_orig_vs_swapped_noK": -0.10303030303030303,
+ "irt_vs_paper_difficulty": {
+  "spearman": 0.1127489580823151,
+  "mean_b": {
+   "easy": -1.216005102042548,
+   "medium": -0.9152086603648855,
+   "hard": -0.6639791418570424
+  }
+ }
+}

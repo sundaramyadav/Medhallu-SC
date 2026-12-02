@@ -1,0 +1,14 @@
+model,f1_ns,p_ns,f1_r,p_r,response_pct
+GPT-4o-mini,83.6,77.7,84.1,82.0,100.0
+Gemma-2-2b-it,75.5,67.2,71.5,67.4,89.2
+Llama-3.2-3B-Instruct,76.8,67.9,73.4,55.5,90.8
+Qwen2.5-3B-Instruct,69.2,47.0,67.6,49.8,94.2
+BioMistral-7B,67.2,53.2,64.8,54.5,98.7
+Qwen2.5-7B-Instruct,88.6,91.6,83.9,85.0,74.6
+OpenBioLLM-Llama3-8B,40.2,58.9,42.4,55.5,99.4
+Llama-3.1-8B-UltraMedical,72.9,56.1,77.3,73.4,95.1
+DeepSeek-R1-Distill-Llama-8B,68.9,85.4,81.2,83.4,95.2
+Llama-3.1-8B-Instruct,77.7,92.7,80.0,88.6,99.7
+Gemma-2-9b-it,84.7,83.4,83.8,78.6,90.3
+Qwen2.5-14B-Instruct,88.8,92.5,85.2,84.3,87.0
+GPT-4o,84.9,78.3,87.7,88.3,95.2

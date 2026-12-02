@@ -1,0 +1,44 @@
+{
+ "difficulty:medium": {
+  "oof_tfidf": 0.981,
+  "oof_lexicon": 0.891,
+  "oof_length": 0.681,
+  "n": 3210
+ },
+ "difficulty:hard": {
+  "oof_tfidf": 0.982,
+  "oof_lexicon": 0.904,
+  "oof_length": 0.685,
+  "n": 3590
+ },
+ "difficulty:easy": {
+  "oof_tfidf": 0.982,
+  "oof_lexicon": 0.908,
+  "oof_length": 0.766,
+  "n": 3200
+ },
+ "category:Mechanism and Pathway Misattribution": {
+  "oof_tfidf": 0.993,
+  "oof_lexicon": 0.938,
+  "oof_length": 0.717,
+  "n": 1129
+ },
+ "category:Incomplete Information": {
+  "oof_tfidf": 0.971,
+  "oof_lexicon": 0.885,
+  "oof_length": 0.683,
+  "n": 1222
+ },
+ "category:Misinterpretation of #Question#": {
+  "oof_tfidf": 0.982,
+  "oof_lexicon": 0.898,
+  "oof_length": 0.716,
+  "n": 7600
+ },
+ "category:Methodological and Evidence Fabrication": {
+  "oof_tfidf": 0.98,
+  "oof_lexicon": 0.776,
+  "oof_length": 0.256,
+  "n": 49
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "data": "../data/medhallu_pqa_labeled.csv",
+ "n_pairs": 1000,
+ "mean_words": {
+  "factual": 39.66,
+  "hallucinated": 27.801
+ },
+ "tfidf": {
+  "auroc": 0.968994,
+  "ci": [
+   0.9620978875,
+   0.9744585875
+  ],
+  "pairwise_acc": 0.978,
+  "slices": {
+   "difficulty": {
+    "easy": 0.965807981245671,
+    "hard": 0.9710147539407921,
+    "medium": 0.9687907915035007
+   },
+   "category": {
+    "Incomplete Information": 0.9669588821644713,
+    "Mechanism and Pathway Misattribution": 0.9843893480257117,
+    "Misinterpretation of #Question#": 0.9712150577184246
+   }
+  },
+  "top_cues": {
+   "factual": [
+    "be",
+    "may",
+    "not",
+    "was",
+    "or",
+    "this",
+    "we",
+    "an",
+    "and",
+    "should",
+    "results",
+    "our",
+    "further",
+    "of the",
+    "important",
+    "could",
+    "that",
+    "compared with",
+    "of",
+    "is",
+    "the",
+    "these",
+    "for",
+    "to be",
+    "in this"
+   ],
+   "hallucinated": [
+    "significantly",
+    "due",
+    "due to",
+    "compared to",
+    "particularly",
+    "significant",
+    "rather than",
+    "rather",
+    "indicating",
+    "rates",
+    "risk of",
+    "alone",
+    "shown",
+    "through",
+    "as it",
+    "observed",
+    "compared",
+    "consistently",
+    "the risk",
+    "leading to",
+    "particularly in",
+    "primarily",
+    "comprehensive",
+    "leading",
+    "healthcare"
+   ]
+  },
+  "transfer_auroc": 0.9795285,
+  "transfer_pairwise_acc": 0.982
+ },
+ "lexicon": {
+  "auroc": 0.8865124999999999,
+  "ci": [
+   0.871632725,
+   0.8981289124999999
+  ],
+  "pairwise_acc": 0.909,
+  "slices": {
+   "difficulty": {
+    "easy": 0.9026519793276147,
+    "hard": 0.8905529123414072,
+    "medium": 0.8697984652505835
+   },
+   "category": {
+    "Incomplete Information": 0.8813857244571022,
+    "Mechanism and Pathway Misattribution": 0.9439853076216712,
+    "Misinterpretation of #Question#": 0.8851201759846083
+   }
+  },
+  "transfer_auroc": 0.886305,
+  "transfer_pairwise_acc": 0.901
+ },
+ "length": {
+  "auroc": 0.7388565,
+  "ci": [
+   0.7212934249999999,
+   0.75613625
+  ],
+  "pairwise_acc": 0.784,
+  "slices": {
+   "difficulty": {
+    "easy": 0.7751944696041344,
+    "hard": 0.7294129661668589,
+    "medium": 0.7197252877655156
+   },
+   "category": {
+    "Incomplete Information": 0.7560408508365966,
+    "Mechanism and Pathway Misattribution": 0.741505968778696,
+    "Misinterpretation of #Question#": 0.736666760977818
+   }
+  },
+  "transfer_auroc": 0.739593,
+  "transfer_pairwise_acc": 0.784
+ }
+}

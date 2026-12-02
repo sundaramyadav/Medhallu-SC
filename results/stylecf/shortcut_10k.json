@@ -1,0 +1,127 @@
+{
+ "data": "../data/medhallu_all_10k.csv",
+ "n_pairs": 10000,
+ "mean_words": {
+  "factual": 37.6771,
+  "hallucinated": 27.7112
+ },
+ "tfidf": {
+  "auroc": 0.9816084550000002,
+  "ci": [
+   0.979988289375,
+   0.982956654
+  ],
+  "pairwise_acc": 0.986,
+  "slices": {
+   "difficulty": {
+    "easy": 0.9816051757812501,
+    "hard": 0.9822294209386954,
+    "medium": 0.9808178783202803
+   },
+   "category": {
+    "Incomplete Information": 0.9706519322513334,
+    "Mechanism and Pathway Misattribution": 0.9927846350462601,
+    "Methodological and Evidence Fabrication": 0.9804248229904207,
+    "Misinterpretation of #Question#": 0.9819722905124655
+   }
+  },
+  "top_cues": {
+   "factual": [
+    "may",
+    "and",
+    "be",
+    "was",
+    "or",
+    "we",
+    "of",
+    "our",
+    "results",
+    "an",
+    "that",
+    "might",
+    "were",
+    "should",
+    "these",
+    "compared with",
+    "could",
+    "further",
+    "important",
+    "this",
+    "for",
+    "data",
+    "these results",
+    "therefore",
+    "may be"
+   ],
+   "hallucinated": [
+    "significantly",
+    "significant",
+    "compared to",
+    "enhances",
+    "indicating",
+    "rather",
+    "due to",
+    "due",
+    "rather than",
+    "primarily",
+    "particularly",
+    "inversely",
+    "enhancing",
+    "predominantly",
+    "exacerbates",
+    "direct",
+    "no significant",
+    "shown",
+    "found to",
+    "rates",
+    "is inversely",
+    "compared",
+    "increases",
+    "alone",
+    "through"
+   ]
+  }
+ },
+ "lexicon": {
+  "auroc": 0.9012827700000001,
+  "ci": [
+   0.8971263535,
+   0.9048066345
+  ],
+  "pairwise_acc": 0.9056,
+  "slices": {
+   "difficulty": {
+    "easy": 0.9082051757812499,
+    "hard": 0.9044606264693786,
+    "medium": 0.8908039518250018
+   },
+   "category": {
+    "Incomplete Information": 0.885025554415637,
+    "Mechanism and Pathway Misattribution": 0.9383904958337289,
+    "Methodological and Evidence Fabrication": 0.7757184506455644,
+    "Misinterpretation of #Question#": 0.8984632790858726
+   }
+  }
+ },
+ "length": {
+  "auroc": 0.70950529,
+  "ci": [
+   0.7031348618750001,
+   0.715246352875
+  ],
+  "pairwise_acc": 0.7394,
+  "slices": {
+   "difficulty": {
+    "easy": 0.76560654296875,
+    "hard": 0.685295854315221,
+    "medium": 0.6813079744955891
+   },
+   "category": {
+    "Incomplete Information": 0.6826574851133476,
+    "Mechanism and Pathway Misattribution": 0.7172462677726512,
+    "Methodological and Evidence Fabrication": 0.2559350270720533,
+    "Misinterpretation of #Question#": 0.715674376731302
+   }
+  }
+ }
+}

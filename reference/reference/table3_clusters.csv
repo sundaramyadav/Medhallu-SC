@@ -1,0 +1,4 @@
+metric,fooled,not_fooled,p_value
+cosine_similarity,0.715,0.696,0.004
+euclidean_distance,0.714,0.750,0.002
+rouge1_f1,0.358,0.319,0.002

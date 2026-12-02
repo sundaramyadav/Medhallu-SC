@@ -1,0 +1,17 @@
+numpy
+pandas
+scipy
+scikit-learn
+torch
+transformers>=4.44
+datasets
+sentence-transformers
+rouge-score
+tqdm
+pyyaml
+pytest
+# GPU runs (paper-scale):
+# vllm>=0.6
+# API rows / generation pipeline:
+# openai
+# textgrad
